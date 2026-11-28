@@ -1,0 +1,47 @@
+/*
+ * Avora design tokens — the single source for color, type, radius, spacing
+ * and motion. Tailwind reads these through @theme, so every utility
+ * (bg-cream, text-espresso, rounded-card, font-display…) maps to a token here.
+ */
+@theme {
+  /* Brand palette — redesign brief, Nov 2026 */
+  --color-paper: #f9f8f2;      /* Off-White: primary background */
+  --color-butter: #f1f3b8;     /* Butter Yellow: feature sections, creative blocks */
+  --color-ink: #171717;        /* Near Black: headlines, body (16.9:1 paper, 15.6:1 butter) */
+  --color-ink-soft: #5c5650;   /* secondary text (6.8:1 paper, 6.3:1 butter) */
+  --color-pink: #d58ea4;       /* Dusty Pink: buttons, parentheses, accents. Never small text on light */
+  --color-berry: #6a393f;      /* Deep Berry: links, small accents (8.7:1 paper), dark blocks */
+  --color-stone: #e3e1d6;      /* borders, dividers, slide frames */
+
+  /* Typography */
+  --font-sans: "Nunito", ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+  /* Large headlines: bold Helvetica-style grotesk. Everything else: rounded Nunito. */
+  --font-display: "Inter Tight Variable", "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  /* Fluid type scale (mobile → desktop) */
+  --text-display: clamp(2.5rem, 1.2rem + 7vw, 7.5rem);
+  --text-display--line-height: 0.88;
+  --text-h1: clamp(2.25rem, 1.4rem + 4.2vw, 5.5rem);
+  --text-h1--line-height: 0.9;
+  --text-h2: clamp(2.125rem, 1.6rem + 2.2vw, 3.5rem);
+  --text-h2--line-height: 0.95;
+  --text-h3: clamp(1.5rem, 1.4rem + 0.4vw, 1.75rem);
+  --text-h3--line-height: 1.25;
+  --text-body: clamp(1.0625rem, 1.03rem + 0.15vw, 1.125rem);
+  --text-body--line-height: 1.6;
+  --text-small: 0.875rem;
+  --text-small--line-height: 1.5;
+
+  /* Radius — editorial panels and photos are square; buttons, chips and
+     form fields stay rounded as the playful counterpoint to the logo. */
+  --radius-panel: 0;
+  --radius-card: 1.5rem;
+  --radius-field: 0.875rem;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --container-site: 75rem; /* 1200px */
+
+  /* Motion */
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}

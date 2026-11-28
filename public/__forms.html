@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!--
+  Netlify Forms registration. Not a real page: Netlify reads this file at
+  deploy time to learn the form names and fields. Keep in sync with
+  src/components/forms/ContactForm.tsx and GetStartedForm.tsx.
+-->
+<html lang="en">
+  <head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Forms</title></head>
+  <body>
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input name="bot-field">
+      <input name="name"><input name="email"><input name="phone"><input name="business">
+      <input name="packages"><textarea name="message"></textarea>
+      <input name="budget"><input name="method"><input name="language"><input name="consent">
+    </form>
+    <form name="get-started" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input name="bot-field">
+      <input name="package"><input name="package_name"><input name="payment"><input name="price">
+      <input name="name"><input name="email"><input name="phone"><input name="business">
+      <input name="language"><input name="method">
+      <input name="current_site"><input name="domain"><input name="ready"><textarea name="goal"></textarea><input name="launch_date">
+      <input name="platforms"><input name="profiles"><textarea name="marketing_goal"></textarea><input name="ad_budget">
+      <input name="state"><input name="names"><textarea name="describe"></textarea><input name="owners">
+      <input name="entity"><input name="llc_formed"><input name="itin_return">
+      <input name="card_name"><input name="has_logo"><textarea name="card_details"></textarea><input name="card_delivery">
+      <input name="email_provider"><input name="mailboxes">
+      <input name="has_gbp"><input name="service_area"><textarea name="main_services"></textarea>
+      <textarea name="notes"></textarea>
+    </form>
+  </body>
+</html>

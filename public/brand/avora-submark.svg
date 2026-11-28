@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">Avora star submark</title>
+<rect width="256" height="256" rx="66" fill="#FF5A00"/>
+<path d="M128 40 C140 89 161 111 216 128 C161 145 140 167 128 216 C116 167 95 145 40 128 C95 111 116 89 128 40Z" fill="#FFF9F3"/>
+<path d="M128 96 L135 119 L158 128 L135 135 L128 158 L121 135 L98 128 L121 119Z" fill="#3B2A20"/>
+</svg>

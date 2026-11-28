@@ -1,0 +1,1095 @@
+{
+  "meta": {
+    "title": "Avora Business & Creative Studio",
+    "description": "Sitios web, marketing digital y asistencia para abrir tu negocio. Con sede en Jacksonville, Florida. Atención en inglés, portugués y español."
+  },
+  "nav": {
+    "skip": "Saltar al contenido",
+    "home": "Inicio de Avora",
+    "services": "Servicios",
+    "creative": "Estudio Creativo",
+    "business": "Estudio de Negocios",
+    "websites": "Crea tu sitio web",
+    "marketing": "Haz crecer tu negocio",
+    "formation": "Abre tu negocio",
+    "allServices": "Todos los servicios",
+    "work": "Portafolio",
+    "pricing": "Precios",
+    "about": "Fundadora",
+    "contact": "Contacto",
+    "quote": "Pedir cotización",
+    "menu": "Menú",
+    "closeMenu": "Cerrar menú",
+    "language": "Idioma",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "disclaimer": "Aviso legal",
+    "story": "Nuestra Historia",
+    "quoteShort": "Cotizar",
+    "byCategory": "¿Qué necesitas?",
+    "catBusiness": "Abre tu negocio",
+    "catBrand": "Crea tu marca",
+    "catWebsite": "Crea tu sitio web",
+    "catGrow": "Haz crecer tu negocio",
+    "catBundles": "Paquetes completos"
+  },
+  "footer": {
+    "servicesHeading": "Servicios",
+    "companyHeading": "Empresa",
+    "contactHeading": "Contáctanos",
+    "legalHeading": "Legal",
+    "disclaimer": "Avora ofrece únicamente asistencia administrativa con solicitudes. No somos un bufete de abogados, una asesoría fiscal, un agente del IRS ni un Certifying Acceptance Agent, y no damos asesoría legal ni fiscal.",
+    "rights": "© {year} Avora Business & Creative Studio. Todos los derechos reservados."
+  },
+  "pages": {
+    "home": "Inicio",
+    "about": "Sobre Avora",
+    "services": "Servicios",
+    "websites": "Diseño y Desarrollo de Sitios Web",
+    "marketing": "Marketing Digital",
+    "formation": "Apertura de Empresa",
+    "work": "Nuestro Trabajo",
+    "caseStudy": "Caso de estudio",
+    "pricing": "Precios y Paquetes",
+    "contact": "Pedir cotización",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio",
+    "disclaimer": "Aviso Legal",
+    "inProgress": "Estamos construyendo esta página. Mientras tanto, cuéntanos sobre tu proyecto y te enviaremos una cotización.",
+    "notFound": "Esta página no existe.",
+    "backHome": "Volver al inicio",
+    "story": "Nuestra Historia"
+  },
+  "shell": {
+    "lead": "Sitios web, marketing y apertura de empresa para pequeños negocios, desde tu primer trámite hasta tu primer cliente.",
+    "seeWork": "Ver nuestro trabajo"
+  },
+  "ui": {
+    "pricing": {
+      "tabs": "Categorías de paquetes",
+      "website": "Crea Tu Sitio Web",
+      "marketing": "Haz Crecer Tu Negocio",
+      "business": "Abre Tu Negocio",
+      "bundle": "Paquetes Completos",
+      "mostPopular": "Más elegido",
+      "from": "Desde",
+      "choose": "Elegir {name}",
+      "pages": "Páginas",
+      "revisions": "Rondas de revisión",
+      "timeline": "Plazo",
+      "price": "Precio",
+      "included": "Incluido",
+      "notIncluded": "No incluido",
+      "compare": "Comparar paquetes",
+      "whatsInside": "Qué incluye",
+      "excludes": "No incluido",
+      "feesTitle": "Costos que no están en nuestro precio",
+      "feesBody": "Se pagan directamente al proveedor o a la agencia del gobierno, nunca a Avora.",
+      "thirdParty": "Costos de terceros",
+      "government": "Tarifas del gobierno",
+      "official": "Sitio oficial",
+      "upTo": "Hasta {n}",
+      "select": "Elegir paquete",
+      "getStarted": "Empezar",
+      "requestQuote": "Pedir cotización",
+      "branding": "Crea Tu Marca",
+      "featured": "Destacado",
+      "startingAt": "Desde",
+      "bestFor": "Ideal para",
+      "upgrades": "Extras opcionales",
+      "worth": "{amount} si lo compras por separado",
+      "save": "Ahorras {amount}",
+      "oneTime": "Servicios únicos",
+      "monthly": "Planes mensuales",
+      "monthlyNote": "El presupuesto de anuncios no está incluido. Los clientes le pagan directamente a Google o Meta por sus anuncios.",
+      "letsTalk": "Hablemos de tu proyecto"
+    },
+    "form": {
+      "required": "Obligatorio",
+      "optional": "opcional",
+      "name": "Tu nombre",
+      "email": "Correo electrónico",
+      "phone": "Teléfono",
+      "business": "Nombre del negocio",
+      "message": "Cuéntanos sobre tu proyecto",
+      "messageHint": "¿Qué necesitas y para cuándo?",
+      "language": "Idioma preferido",
+      "services": "¿En qué te podemos ayudar?",
+      "servicesHint": "Elige una o más opciones.",
+      "consent": "Acepto que me contacten sobre mi solicitud. Consulta nuestra política de privacidad.",
+      "submit": "Enviar solicitud",
+      "errorEmail": "Escribe un correo como nombre@ejemplo.com.",
+      "errorRequired": "Este campo es obligatorio.",
+      "noSensitive": "Por favor, no incluyas aquí números de Seguro Social, pasaporte ni identificación fiscal."
+    },
+    "process": {
+      "step": "Paso",
+      "steps": [
+        {
+          "title": "Conocernos",
+          "body": "Una llamada gratis para entender tu negocio, tus metas y tu presupuesto."
+        },
+        {
+          "title": "Planear",
+          "body": "Una propuesta clara: alcance, plazo y precio fijo."
+        },
+        {
+          "title": "Crear",
+          "body": "Diseñamos, construimos o hacemos el trámite, con avances en cada etapa."
+        },
+        {
+          "title": "Lanzar",
+          "body": "Tu sitio sale al aire o tus documentos se envían."
+        },
+        {
+          "title": "Crecer",
+          "body": "Marketing mensual opcional para seguir atrayendo clientes."
+        }
+      ]
+    },
+    "work": {
+      "viewCase": "Ver caso de estudio",
+      "services": "Servicios",
+      "platform": "Plataforma",
+      "industry": "Industria",
+      "visit": "Visitar sitio"
+    },
+    "swipe": "Desliza para ver más",
+    "readMore": "Seguir leyendo",
+    "readLess": "Mostrar menos"
+  },
+  "beliefs": {
+    "label": "Un poco sobre lo que creemos",
+    "title": "Crea una visión",
+    "p1": "Todo gran negocio comienza con una visión.",
+    "p2": "En Avora, creemos que lo que imaginas merece la oportunidad de hacerse realidad.",
+    "closing": "Todo comienza con tu visión.",
+    "p3": "Con diseño cuidadoso, estrategia creativa y apoyo práctico para tu negocio, ayudamos a emprendedores a convertir ideas en negocios, marcas y experiencias digitales hechas con propósito."
+  },
+  "home": {
+    "heroBlurb": "Sitios web, marketing y apertura de empresa",
+    "servicesTitle": "Lo que hacemos",
+    "servicesBlurb": "Hecho para pequeños negocios con grandes planes",
+    "rows": {
+      "creative": "Estudio creativo",
+      "creativeValue": "Sitios web, redes sociales, anuncios en Google y Meta",
+      "business": "Estudio de negocios",
+      "businessValue": "Asistencia con solicitudes de LLC, EIN e ITIN",
+      "languages": "Idiomas",
+      "languagesValue": "Inglés, portugués y español",
+      "from": "Desde"
+    },
+    "explore": "Ver servicios",
+    "ctaTitle": "¿Listo para empezar?",
+    "ctaBody": "Cuéntanos tu idea y recibe una cotización clara y fija.",
+    "seePricing": "Ver precios",
+    "heroAside": "Un estudio creativo y de negocios que ayuda a pequeñas empresas a lanzar, verse profesionales y crecer."
+  },
+  "about": {
+    "label": "Un poco sobre mí",
+    "title": "Hola, soy Camila",
+    "p1": "Soy la fundadora de Avora. Abrí y manejo mi propio negocio de servicios aquí en Jacksonville, así que conozco la parte que nadie publica: los trámites, las dudas y ese primer cliente que no sabes si va a decir que sí.",
+    "p2": "Creé Avora para ser la socia que me hubiera gustado tener: un solo lugar para formar tu negocio, darle forma a tu marca y lanzar tu sitio web, en inglés, portugués o español.",
+    "p3": "Cuando no estoy trabajando, me encuentras en un museo de arte, en una caminata larga o en casa con mi gato negro.",
+    "sign": "— Camila",
+    "rows": {
+      "based": "Vivo en",
+      "basedValue": "Jacksonville, Florida",
+      "languages": "Hablo",
+      "languagesValue": "Português, English, Español",
+      "for": "Trabajo con",
+      "forValue": "Pequeños negocios y quienes emprenden por primera vez",
+      "offClock": "Fuera del trabajo",
+      "offClockValue": "Arte, caminatas largas y mi gato negro"
+    }
+  },
+  "home2": {
+    "hero": {
+      "lines": [
+        "Las grandes ideas",
+        "merecen",
+        "comienzos",
+        "audaces."
+      ],
+      "lead": "Desde el primer trámite de tu negocio hasta tu primer sitio web y más allá, Avora une pensamiento creativo y apoyo práctico para ayudarte a convertir tu visión en algo real.",
+      "primary": "Pedir cotización",
+      "secondary": "Ver Nuestro Trabajo",
+      "compositionLabel": "Proyectos de sitios web de Avora"
+    },
+    "philosophy": {
+      "label": "Nuestra filosofía",
+      "b1": "Todo gran negocio comienza con una visión.",
+      "b2": [
+        "Una idea.",
+        "Una posibilidad.",
+        "La convicción de que se puede crear algo más grande."
+      ],
+      "b3": "En Avora, creemos que una visión es más que un sueño. Es un rumbo, un propósito que vale la pena seguir y la base de todo lo que viene después.",
+      "b4": "Pero hasta las ideas más extraordinarias necesitan algo más que inspiración. Necesitan claridad, intención y las herramientas correctas para hacerse realidad.",
+      "b5": "Ahí es donde entramos nosotros.",
+      "b6": "Unimos el desarrollo de negocios y el pensamiento creativo para ayudar a emprendedores a convertir lo que imaginan en algo concreto.",
+      "b7": "Porque detrás de cada negocio hay una persona que un día imaginó algo diferente.",
+      "b8": "Y creemos que esa visión merece ser construida.",
+      "tagline": "Todo comienza con tu visión."
+    },
+    "services": {
+      "title": "Lo que hacemos",
+      "business": "Avora Business",
+      "creative": "Avora Creative",
+      "businessNote": "Solo asistencia administrativa y con solicitudes — no es asesoría legal ni fiscal.",
+      "from": "Desde",
+      "included": "Incluido en los paquetes de sitios web",
+      "custom": "Cotización personalizada",
+      "all": "Ver todos los paquetes",
+      "items": {
+        "llc": {
+          "name": "Asistencia para abrir una LLC",
+          "desc": "Ayuda para preparar y registrar tu LLC ante el estado. Las tarifas estatales se pagan por separado."
+        },
+        "ein": {
+          "name": "Asistencia para solicitar el EIN",
+          "desc": "Ayuda para solicitar tu EIN. El EIN es gratis en el IRS; nuestra tarifa cubre la asistencia opcional."
+        },
+        "itin": {
+          "name": "Asistencia para solicitar el ITIN",
+          "desc": "Ayuda para preparar tu paquete del Formulario W-7. La elegibilidad y los documentos dependen de tu situación."
+        },
+        "setup": {
+          "name": "Apoyo para arrancar tu negocio",
+          "desc": "Ayuda práctica con los primeros pasos después del registro, para que tu negocio esté listo para operar."
+        },
+        "websites": {
+          "name": "Sitios Web",
+          "desc": "Sitios a medida, listos para celular y hechos para traer cotizaciones, en hasta 3 idiomas."
+        },
+        "branding": {
+          "name": "Branding e Identidad Visual",
+          "desc": "Ajuste de logo, paleta de colores y tipografía para que tu negocio sea reconocible."
+        },
+        "marketing": {
+          "name": "Marketing Digital",
+          "desc": "Contenido constante en redes, textos y programación de publicaciones."
+        },
+        "ads": {
+          "name": "Anuncios en Google y Meta",
+          "desc": "Configuración de campaña o gestión mensual. El presupuesto de anuncios se paga directo a la plataforma."
+        },
+        "gbp": {
+          "name": "Perfil de Empresa en Google",
+          "desc": "Crea o mejora tu perfil para que los clientes de tu zona te encuentren."
+        },
+        "seo": {
+          "name": "SEO Básico",
+          "desc": "Títulos, descripciones y estructura del sitio que ayudan a los buscadores a entender tu página."
+        },
+        "businessCards": {
+          "name": "Tarjetas de Presentación",
+          "desc": "Diseño personalizado y 50 tarjetas impresas en alta calidad."
+        },
+        "email": {
+          "name": "Correo Profesional",
+          "desc": "Un correo con tu propio dominio, configurado en tu celular y computadora."
+        },
+        "launch": {
+          "name": "Asistencia para Lanzar tu Negocio",
+          "desc": "Dominio, correo, lista de pasos para lanzar y referencias a profesionales con licencia cuando sea necesario."
+        },
+        "logo": {
+          "name": "Diseño de Logo",
+          "desc": "2 conceptos, hasta 2 rondas de cambios y todos los archivos que necesitas."
+        },
+        "brandKit": {
+          "name": "Kit de Identidad Visual",
+          "desc": "Logo, ícono, colores, tipografías, imágenes para redes y una mini guía de estilo."
+        },
+        "digitalCard": {
+          "name": "Tarjeta de Presentación Digital",
+          "desc": "Una tarjeta de contacto con código QR que la gente guarda con un toque."
+        },
+        "socialKit": {
+          "name": "Kit Inicial para Redes",
+          "desc": "2 perfiles configurados, biografías y 6 plantillas con tu marca."
+        },
+        "landing": {
+          "name": "Landing Pages",
+          "desc": "Una página enfocada para un anuncio, una promoción o un servicio."
+        },
+        "refresh": {
+          "name": "Renovación de Sitio Web",
+          "desc": "Mejora hasta 3 secciones del sitio que ya tienes."
+        },
+        "local": {
+          "name": "Visibilidad Local",
+          "desc": "Perfil en Google, SEO local básico y una plantilla para pedir reseñas."
+        },
+        "social": {
+          "name": "Redes Sociales",
+          "desc": "12 publicaciones al mes en 2 redes, con textos y programación."
+        },
+        "consult": {
+          "name": "Consultoría de Marketing",
+          "desc": "60 minutos sobre tus metas y los próximos pasos por escrito."
+        },
+        "bundles": {
+          "name": "Paquetes completos",
+          "desc": "Apertura del negocio, sitio web y marketing juntos, por menos que comprarlos por separado."
+        }
+      },
+      "includedBusiness": "Incluido desde el Sitio Empresarial",
+      "groups": {
+        "business": "Abre tu negocio",
+        "branding": "Crea tu marca",
+        "website": "Crea tu sitio web",
+        "marketing": "Haz crecer tu negocio",
+        "bundle": "Paquetes completos"
+      },
+      "monthly": "Mensual"
+    },
+    "work": {
+      "title": "Nuestro trabajo",
+      "visit": "Visitar sitio",
+      "case": "Ver proyecto",
+      "category": "Categoría",
+      "services": "Servicios"
+    },
+    "founder": {
+      "title": "Detrás de toda visión, hay una historia.",
+      "name": "Camila",
+      "role": "Fundadora, Avora Business & Creative Studio",
+      "blocks": [
+        {
+          "t": "lead",
+          "text": "Siempre me han fascinado las historias de las personas."
+        },
+        {
+          "t": "p",
+          "text": "De dónde vienen. Cómo crecieron. Las experiencias que las formaron. Los retos que enfrentaron, las decisiones que tomaron y los momentos que cambiaron el rumbo de su vida."
+        },
+        {
+          "t": "p",
+          "text": "Siempre me ha gustado escuchar, entender y descubrir qué hace diferente a cada persona."
+        },
+        {
+          "t": "p",
+          "text": "Y en algún momento me di cuenta de algo: los negocios más significativos no se construyen solo con ideas. Se construyen con las personas detrás de esas ideas."
+        },
+        {
+          "t": "p",
+          "text": "Nuestros orígenes, nuestras experiencias, nuestras luchas y las formas en que aprendimos a salir adelante se vuelven parte de lo que creamos."
+        },
+        {
+          "t": "p",
+          "text": "Creo que esas historias no deberían quedarse atrás cuando empezamos un negocio. Pueden ser justo lo que le da carácter, propósito y una identidad que nadie más puede copiar."
+        },
+        {
+          "t": "strong",
+          "text": "Esa es la filosofía detrás de Avora."
+        },
+        {
+          "t": "p",
+          "text": "No quiero solo ayudar a alguien a abrir una empresa, diseñar un sitio web o crear una marca. Quiero entender a la persona detrás de la visión."
+        },
+        {
+          "t": "questions",
+          "lines": [
+            "¿Qué te trajo hasta aquí?",
+            "¿Qué te inspiró?",
+            "¿Qué has superado?",
+            "Y, sobre todo, ¿qué esperas crear?"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Porque cuando nos tomamos el tiempo de entender la historia, podemos construir algo auténtico, intencional y verdaderamente tuyo."
+        },
+        {
+          "t": "p",
+          "text": "Creé Avora para llevar esa conexión humana al proceso de construir un negocio."
+        },
+        {
+          "t": "p",
+          "text": "Para unir creatividad y comprensión, apoyo práctico y propósito personal, ideas y las experiencias que les dan sentido."
+        },
+        {
+          "t": "pull",
+          "lines": [
+            "Porque creo que la mayor diferencia que podemos hacer no es solo ayudar a alguien a empezar algo.",
+            "Es ayudarle a construir algo que refleje quién es, en qué cree y todo lo que ha recorrido."
+          ]
+        },
+        {
+          "t": "tagline",
+          "text": "Todo comienza con tu visión."
+        }
+      ]
+    },
+    "packages": {
+      "title": "Paquetes",
+      "websites": "Sitios web",
+      "marketing": "Marketing mensual",
+      "business": "Asistencia empresarial",
+      "bundles": "Paquetes combinados",
+      "from": "Desde",
+      "note": "Elige un paquete y envíanos algunos detalles. Te respondemos en 1 día hábil con una cotización.",
+      "cta": "Ver todos los paquetes"
+    },
+    "cta": {
+      "primary": "Pedir cotización",
+      "secondary": "Ver Paquetes",
+      "body": "Cuéntanos lo que estás imaginando. Te ayudamos a dar el primer paso."
+    }
+  },
+  "pricingPage": {
+    "title": "Paquetes y precios",
+    "lead": "Todo lo que necesitas para pasar de una idea a un negocio que la gente encuentra: abrirlo, tu marca, tu sitio web y tu marketing. Todos los precios están aquí, con lo que incluye y lo que no.",
+    "checkoutNote": "Servicios con precio fijo: elige uno, envía algunos detalles y te respondemos en 1 día hábil con los próximos pasos. Los precios “desde” y las cotizaciones a medida empiezan con una conversación corta para confirmar el alcance antes de cobrar nada.",
+    "legalTitle": "Sobre la asistencia empresarial",
+    "legal": "Avora ofrece únicamente asistencia administrativa y con solicitudes. No somos un bufete de abogados, una firma de contabilidad, un preparador de impuestos, un agente del IRS ni un Certifying Acceptance Agent, y no damos asesoría legal ni fiscal. El EIN es gratis directamente en el IRS; nuestra tarifa cubre la ayuda opcional. No garantizamos la aprobación de solicitudes de LLC, EIN o ITIN. La elegibilidad y los documentos del ITIN dependen de la situación de cada persona. Las tarifas del gobierno, los impuestos y los cargos de terceros siempre son aparte de nuestras tarifas.",
+    "faqTitle": "Preguntas",
+    "faq": [
+      {
+        "q": "¿Cómo se pagan los sitios web?",
+        "a": "Los proyectos de sitio web empiezan con un depósito del 50%. El resto se factura antes de que tu sitio salga al aire."
+      },
+      {
+        "q": "¿Qué significa “desde”?",
+        "a": "Es el precio para el alcance descrito en la tarjeta. Si tu proyecto necesita más (páginas, idiomas o funciones extra), te enviamos una cotización por escrito antes de cualquier trabajo o pago."
+      },
+      {
+        "q": "¿Cómo funcionan los planes mensuales?",
+        "a": "Se cobran mes a mes y puedes cancelar con 30 días de aviso. Cada plan dice exactamente cuántas publicaciones, redes y campañas incluye."
+      },
+      {
+        "q": "¿El presupuesto de anuncios está incluido?",
+        "a": "No. El presupuesto de anuncios no está incluido. Le pagas directamente a Google o Meta; nuestra tarifa cubre la configuración y la gestión."
+      },
+      {
+        "q": "¿Por qué elegir un paquete completo?",
+        "a": "Los paquetes combinan servicios que funcionan bien juntos y cuestan menos que comprar cada uno por separado. El ahorro aparece en cada paquete."
+      },
+      {
+        "q": "¿El EIN y el Perfil de Empresa en Google son gratis?",
+        "a": "Sí, los dos son gratis. El IRS emite el EIN sin costo y Google no cobra por el Perfil de Empresa. Nuestra tarifa es solo por la ayuda."
+      },
+      {
+        "q": "¿Cómo se entregan las tarjetas de presentación?",
+        "a": "Las enviamos a tu dirección, o puedes recogerlas con nosotros en Jacksonville. Normalmente están listas en unos 15 días."
+      }
+    ]
+  },
+  "contactPage": {
+    "title": "Hablemos",
+    "lead": "Cuéntanos tu idea, tu negocio o el paquete que tienes en mente. Te respondemos con los próximos pasos y una cotización clara.",
+    "detailsTitle": "Contacto",
+    "email": "Correo electrónico",
+    "phone": "Teléfono",
+    "whatsapp": "WhatsApp",
+    "area": "Zona de servicio",
+    "detailsPending": "Estamos agregando el correo y el teléfono directos. Mientras tanto, el formulario es la mejor forma de contactarnos.",
+    "formTitle": "Pedir cotización",
+    "budget": "Presupuesto estimado",
+    "budgetOptions": [
+      "Menos de $500",
+      "$500–$1,000",
+      "$1,000–$2,500",
+      "$2,500+",
+      "Todavía no sé"
+    ],
+    "method": "Forma de contacto preferida",
+    "methodOptions": [
+      "Correo electrónico",
+      "Llamada",
+      "Mensaje de texto",
+      "WhatsApp"
+    ],
+    "choose": "Elige una opción",
+    "notLive": "El formulario está listo, pero el envío todavía no está conectado, así que no se envió nada. En cuanto el correo de Avora esté configurado, las solicitudes llegarán directo.",
+    "sensitiveError": "Por favor, quita cualquier cosa que parezca un número de Seguro Social, ITIN o pasaporte. Nunca los necesitamos en este formulario.",
+    "notLiveBadge": "El envío del formulario aún no está conectado",
+    "successTitle": "Mensaje enviado.",
+    "successBody": "Gracias. Te respondemos en 1 día hábil.",
+    "error": "Algo salió mal y tu mensaje no se envió. Inténtalo de nuevo en un momento."
+  },
+  "newHome": {
+    "aside": "Un estudio creativo y de negocios para pequeñas empresas y quienes emprenden por primera vez.",
+    "blurb": "Sitios web · Marketing · Apertura de empresa",
+    "business": "Negocios",
+    "creative": "Creativo",
+    "exploreBusiness": "Servicios de negocios",
+    "exploreCreative": "Servicios creativos",
+    "servicesBlurb": "Dos estudios, un solo aliado",
+    "workTitle": "Nuestro trabajo",
+    "allWork": "Todo el trabajo",
+    "storyLabel": "Nuestra historia",
+    "readStory": "Lee nuestra historia",
+    "ctaBody": "Cuéntanos lo que estás imaginando. Te ayudamos a dar el primer paso.",
+    "heroLead": "Cuando crees en lo que estás construyendo, los detalles importan. Cuéntanos qué quieres que la gente entienda sobre tu negocio y cómo quieres que se sienta al conocerlo. Traducimos tu visión en las palabras que usas, en el sitio que presenta tu trabajo y en la forma en que llegas a las personas con quienes quieres trabajar.",
+    "ctaTitle": "Hablemos.",
+    "heroWords": [
+      "Sitios web",
+      "Branding",
+      "Marketing",
+      "LLC · EIN · ITIN"
+    ],
+    "visit": "Visitar sitio",
+    "seeHow": "Ver cómo se hizo"
+  },
+  "founderNote": {
+    "label": "Detrás de Avora",
+    "title": "Un pensamiento detrás de Avora",
+    "paras": [
+      "Siempre he disfrutado conocer a las personas más allá de lo que hacen. Entender de dónde vienen sus ideas, qué les importa y qué han imaginado para sí mismas, aun cuando no sabían bien cómo hacerlo realidad.",
+      "Para mí, crear algo es una mezcla de experiencias, recuerdos, lugares y momentos. Para algunas personas la idea siempre fue clara. Para otras, tardó años en tomar forma. Las dos cosas son bonitas.",
+      "El mundo se está moviendo rápido y hay muchísima información por todas partes. Justamente por eso creo que un pedacito de ti siempre debe vivir dentro de tu negocio, para que, sin importar cuánto crezca, siempre haya una parte de ti en lo que creaste.",
+      "Me encantan los colores. Me encantan las formas. Me gusta sentir las cosas y mirarlas desde otro ángulo. Así que, sin importar cómo veas tu idea, estoy aquí para ayudarte a dar vida a los colores y a la visión que, por ahora, solo existen en tu mente.",
+      "Lo que más me gusta es ver la emoción de mis clientes cuando algo que un día imaginaron se convierte en algo que por fin pueden compartir con el mundo."
+    ],
+    "sign": "— Camila",
+    "quoteLabel": "Un pensamiento detrás de Avora",
+    "quote": "Tener gusto personal es lo que nos hace humanos.",
+    "attribution": "La fundadora · Avora Business & Creative Studio",
+    "closing": "Todo comienza con tu visión."
+  },
+  "certs": {
+    "title": "Certificaciones",
+    "by": "por"
+  },
+  "servicePages": {
+    "common": {
+      "quote": "Pedir cotización",
+      "prices": "Ver precios",
+      "included": "Qué recibes",
+      "packagesTitle": "Paquetes",
+      "howTitle": "Cómo funciona",
+      "faqTitle": "Preguntas",
+      "workTitle": "Sitios web recientes",
+      "ctaTitle": "Hablemos.",
+      "resourcesTitle": "Fuentes oficiales",
+      "resourcesNote": "Sitios del gobierno, como referencia. Los enlaces se abren en una pestaña nueva."
+    },
+    "websites": {
+      "title": "Crea tu sitio web",
+      "intro": "Sitios web para pequeños negocios, hechos para traer llamadas y solicitudes de cotización. Desde un primer sitio sencillo hasta un sitio a medida en hasta 3 idiomas, además de landing pages y renovaciones del sitio que ya tienes.",
+      "included": [
+        "Diseño propio, sin plantillas genéricas",
+        "Hecho primero para el celular",
+        "Formulario de contacto o de cotización",
+        "SEO básico y Google Analytics",
+        "Ayuda para publicarlo",
+        "Hasta 3 idiomas en el Sitio Premium"
+      ],
+      "steps": [
+        {
+          "title": "Llamada",
+          "body": "Hablamos de tu negocio, de quiénes son tus clientes y de lo que tu sitio necesita hacer."
+        },
+        {
+          "title": "Plan",
+          "body": "Recibes la lista de páginas, el plazo y un precio fijo antes de empezar."
+        },
+        {
+          "title": "Diseño y desarrollo",
+          "body": "Ves cómo va quedando el sitio y envías tus comentarios dentro de tus rondas de revisión."
+        },
+        {
+          "title": "Lanzamiento",
+          "body": "Conecto tu dominio, configuro Google Analytics y el sitio sale al aire."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Pago todo por adelantado?",
+          "a": "No. Los proyectos de sitio web empiezan con un depósito del 50%. El resto se factura antes de que el sitio salga al aire."
+        },
+        {
+          "q": "¿Mi sitio puede estar en más de un idioma?",
+          "a": "Sí. El Sitio Premium incluye hasta 3 idiomas. Tú envías o apruebas los textos de cada idioma; la traducción profesional se cotiza aparte."
+        },
+        {
+          "q": "¿Tengo que escribir los textos?",
+          "a": "Tú envías lo básico sobre tu negocio y yo te ayudo a convertirlo en los textos de las páginas. La redacción completa no es parte del paquete Inicial."
+        },
+        {
+          "q": "Ya tengo un sitio. ¿Necesito uno nuevo?",
+          "a": "No siempre. La Renovación de Sitio Web mejora hasta 3 secciones de tu sitio actual. Un rediseño completo se cotiza aparte."
+        },
+        {
+          "q": "¿Qué más voy a pagar?",
+          "a": "El dominio y el hosting se pagan a esos proveedores, no a Avora. Muchos sitios pequeños califican para hosting gratis."
+        },
+        {
+          "q": "¿De quién es el sitio?",
+          "a": "Tuyo. La propiedad queda por escrito en la propuesta antes de empezar."
+        }
+      ],
+      "multiTitle": "Un sitio. Más idiomas. Más oportunidades.",
+      "multiBody": "Un sitio en varios idiomas deja que tus clientes conozcan tu negocio en el idioma en que se sienten más cómodos. Inglés, español y portugués son los más comunes, pero puedes pedir otros idiomas. El Sitio Premium incluye hasta 3 idiomas, con un botón para cambiar de idioma y menú, botones y formularios en cada uno.",
+      "multiNote": "La traducción profesional, más de 3 idiomas, las integraciones avanzadas y los proyectos más grandes se cotizan aparte."
+    },
+    "marketing": {
+      "title": "Haz crecer tu negocio",
+      "intro": "Ayuda para que los clientes de tu zona te encuentren: Perfil de Empresa en Google, SEO local, redes sociales y anuncios. Empieza con una configuración única o un plan mensual con límites claros.",
+      "included": [
+        "Perfil de Empresa en Google y SEO local",
+        "Contenido para redes con un calendario mensual claro",
+        "Configuración o gestión de Google Ads y Meta Ads",
+        "Consultoría de marketing de 60 minutos",
+        "Un informe sencillo cada mes"
+      ],
+      "steps": [
+        {
+          "title": "Llamada",
+          "body": "Repasamos tu negocio, tus metas y dónde pasan tiempo tus clientes en internet."
+        },
+        {
+          "title": "Configuración",
+          "body": "Recibo acceso a tus cuentas y planeo el primer mes."
+        },
+        {
+          "title": "Trabajo mensual",
+          "body": "Las publicaciones, actualizaciones del perfil y anuncios salen con regularidad."
+        },
+        {
+          "title": "Reporte",
+          "body": "Cada mes recibes un resumen sencillo de lo que se hizo y cómo funcionó."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿El presupuesto de anuncios está incluido?",
+          "a": "No. El presupuesto de anuncios no está incluido. Los clientes le pagan directamente a Google o Meta. Nuestra tarifa cubre la configuración y la gestión."
+        },
+        {
+          "q": "¿Cuántas publicaciones incluye?",
+          "a": "Esenciales Digitales incluye 4 publicaciones al mes en el Perfil de Empresa en Google. Crecimiento en Redes agrega 12 publicaciones al mes en 2 redes que tú eliges, normalmente Instagram y Facebook."
+        },
+        {
+          "q": "¿Garantizan posición en Google o resultados?",
+          "a": "No. Nadie puede garantizar con honestidad la posición en Google, la verificación del perfil o los resultados de los anuncios. Hacemos bien el trabajo y te mostramos qué pasó cada mes."
+        },
+        {
+          "q": "¿Google cobra por el Perfil de Empresa?",
+          "a": "No. El Perfil de Empresa en Google es gratis. Nuestra tarifa es por la ayuda con la configuración y la optimización."
+        },
+        {
+          "q": "¿Cómo se cobra?",
+          "a": "Los servicios únicos se pagan una vez. Los planes mensuales se cobran el mismo día cada mes y se pueden cancelar con 30 días de aviso."
+        }
+      ]
+    },
+    "formation": {
+      "title": "Abre tu negocio",
+      "intro": "Ayuda con el papeleo y los primeros pasos para abrir un negocio en EE. UU.: LLC, EIN, ITIN, un correo profesional y una lista de pasos para lanzar.",
+      "included": [
+        "Verificación del nombre y apoyo con el registro de la LLC",
+        "Apoyo con la solicitud del EIN",
+        "Apoyo para preparar el ITIN (Formulario W-7)",
+        "Configuración de correo profesional",
+        "Lista de pasos para lanzar y próximos pasos",
+        "Atención en inglés, portugués o español"
+      ],
+      "steps": [
+        {
+          "title": "Llamada",
+          "body": "Hablamos de lo que necesitas y de si una LLC, un EIN o un ITIN aplica a tu caso."
+        },
+        {
+          "title": "Lista",
+          "body": "Recibes la lista de documentos e información que tu solicitud necesita."
+        },
+        {
+          "title": "Preparación",
+          "body": "Llenamos la solicitud juntos y la revisamos antes de enviarla."
+        },
+        {
+          "title": "Envío",
+          "body": "La solicitud se envía y recibes los próximos pasos."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿El EIN es gratis?",
+          "a": "Sí. El IRS emite el EIN sin costo. La tarifa de Avora cubre la ayuda opcional con la solicitud."
+        },
+        {
+          "q": "¿Las tarifas del estado están incluidas?",
+          "a": "No. Las tarifas del gobierno, los impuestos y los cargos de terceros se pagan aparte de la tarifa de Avora."
+        },
+        {
+          "q": "¿Garantizan que aprueben mi solicitud?",
+          "a": "No. La aprobación depende del estado o del IRS. Te ayudamos a preparar una solicitud completa."
+        },
+        {
+          "q": "¿Quién puede pedir un ITIN?",
+          "a": "Depende de tu situación y de los documentos que tengas. Compartimos los requisitos generales del IRS; no decidimos la elegibilidad ni certificamos documentos."
+        },
+        {
+          "q": "¿Cómo envío mis documentos?",
+          "a": "Nunca por el formulario del sitio. Después de hablar, te enviamos por correo la lista exacta de lo que necesitamos, y tú envías esos documentos directamente por correo a {email}. Nuestra Política de Privacidad explica cómo los protegemos y cuándo los borramos."
+        },
+        {
+          "q": "¿Dan asesoría legal o fiscal?",
+          "a": "No. Avora ayuda solo con el papeleo. Para asesoría legal o fiscal, podemos referirte a un abogado o contador con licencia."
+        }
+      ]
+    },
+    "case": {
+      "back": "Todo el trabajo",
+      "industry": "Industria",
+      "services": "Lo que hice",
+      "platform": "Plataforma",
+      "visit": "Visitar el sitio",
+      "more": "Más trabajos",
+      "howMade": "Cómo se hizo",
+      "seeHow": "Ver cómo se hizo",
+      "brandTitle": "La marca",
+      "brief": "Lo que el proyecto necesitaba",
+      "style": "El estilo",
+      "palette": "Paleta de colores",
+      "typography": "Tipografía",
+      "paletteSoon": "Paleta y fuentes muy pronto."
+    }
+  },
+  "getStarted": {
+    "back": "Todos los paquetes",
+    "step1": "Revisión",
+    "step2": "Tus datos",
+    "included": "Incluido",
+    "notIncluded": "No incluido",
+    "pages": "Páginas",
+    "revisions": "Rondas de revisión",
+    "timeline": "Plazo",
+    "detailsTitle": "Cuéntanos sobre ti",
+    "detailsLead": "Toma unos 3 minutos. Lo usamos para preparar tu proyecto antes de hablar.",
+    "contactTitle": "Contacto",
+    "contactMethod": "Forma de contacto preferida",
+    "methods": [
+      "Correo electrónico",
+      "Llamada",
+      "Mensaje de texto",
+      "WhatsApp"
+    ],
+    "websiteTitle": "Tu sitio web",
+    "currentSite": "Sitio web actual, si tienes uno",
+    "domain": "¿Ya tienes un dominio?",
+    "yesNo": [
+      "Sí",
+      "No",
+      "No sé"
+    ],
+    "ready": "¿Qué tienes ya?",
+    "readyOptions": [
+      "Logo",
+      "Fotos",
+      "Textos para las páginas",
+      "Nada todavía"
+    ],
+    "goal": "¿Qué debe hacer el sitio por tu negocio?",
+    "goalHint": "Por ejemplo: traer solicitudes de cotización, mostrar tu trabajo, recibir reservas.",
+    "launch": "Fecha ideal de lanzamiento",
+    "marketingTitle": "Tu marketing",
+    "platforms": "¿Qué plataformas son más importantes?",
+    "platformOptions": [
+      "Instagram",
+      "Facebook",
+      "TikTok",
+      "LinkedIn",
+      "Perfil de Empresa en Google"
+    ],
+    "profiles": "Enlaces a tus perfiles actuales",
+    "marketingGoal": "¿De qué quieres tener más?",
+    "adBudget": "Presupuesto mensual de anuncios (se paga a Google o Meta)",
+    "adBudgetOptions": [
+      "Menos de $300",
+      "$300–$1,000",
+      "$1,000+",
+      "Todavía no sé"
+    ],
+    "businessTitle": "Tu negocio",
+    "state": "Estado donde se abrirá la LLC",
+    "names": "Dos o tres ideas de nombre para el negocio",
+    "describe": "¿A qué se dedicará el negocio?",
+    "owners": "Número de dueños",
+    "entity": "Tipo de negocio",
+    "entityOptions": [
+      "LLC de un solo dueño",
+      "LLC con varios dueños",
+      "Propietario único (sole proprietor)",
+      "Corporación",
+      "No sé"
+    ],
+    "llcFormed": "¿La LLC ya está abierta?",
+    "itinTitle": "ITIN",
+    "itinReturn": "¿Vas a declarar impuestos en EE. UU. este año?",
+    "itinNote": "Revisamos la elegibilidad y los documentos en la primera llamada. No pongas números de identificación ni documentos en este formulario. Si necesitamos documentos, te los pedimos por correo.",
+    "notesTitle": "¿Algo más?",
+    "notes": "Notas para nosotros",
+    "submit": "Pedir cotización",
+    "sending": "Enviando…",
+    "successTitle": "Solicitud recibida.",
+    "successBody": "Gracias. Te respondemos en 1 día hábil con tu cotización y los próximos pasos.",
+    "error": "Algo salió mal y tu solicitud no se envió. Inténtalo de nuevo en un momento.",
+    "required": "Este campo es obligatorio.",
+    "emailError": "Escribe un correo como nombre@ejemplo.com.",
+    "sensitive": "Por favor, quita cualquier cosa que parezca un número de Seguro Social, ITIN o pasaporte. Nunca los necesitamos aquí.",
+    "legal": "Avora ofrece únicamente asistencia administrativa con solicitudes, no asesoría legal ni fiscal. El EIN es gratis en el IRS; nuestra tarifa cubre la ayuda opcional.",
+    "cardsTitle": "Tu tarjeta de presentación",
+    "cardName": "Nombre y cargo en la tarjeta",
+    "hasLogo": "¿Ya tienes un logo?",
+    "cardDetails": "¿Qué debe llevar la tarjeta?",
+    "cardDetailsHint": "Por ejemplo: teléfono, correo, sitio web, Instagram.",
+    "emailTitle": "Tu correo profesional",
+    "emailProvider": "¿Qué proveedor de correo prefieres?",
+    "emailProviderOptions": [
+      "Google Workspace",
+      "Microsoft 365",
+      "No sé, ayúdame a elegir"
+    ],
+    "mailboxes": "¿Cuántas direcciones de correo?",
+    "localTitle": "Tu perfil en Google",
+    "hasGbp": "¿Ya tienes un Perfil de Empresa en Google?",
+    "serviceArea": "¿Dónde atiendes a tus clientes?",
+    "serviceAreaHint": "Ciudad, barrios o códigos postales. No hace falta la dirección aquí.",
+    "mainServices": "Tus servicios principales",
+    "socialTitle": "Tus redes sociales",
+    "delivery": "¿Cómo quieres recibir tus tarjetas?",
+    "deliveryOptions": [
+      "Enviarlas a mi dirección",
+      "Recogerlas en Jacksonville"
+    ],
+    "deliveryNote": "Confirmamos la dirección de entrega cuando te respondamos. Las tarjetas normalmente están listas en unos 15 días."
+  },
+  "legal": {
+    "updated": "Última actualización: 27 de noviembre de 2026",
+    "contactLine": "¿Preguntas? Escribe a {email} o llama al {phone}.",
+    "privacy": {
+      "intro": "Esta política explica qué información recopila Avora Business & Creative Studio (“Avora”, “nosotros”), para qué, y cómo la protegemos. Es corta y en lenguaje sencillo.",
+      "sections": [
+        {
+          "h": "Qué recopilamos",
+          "p": [
+            "Cuando llenas un formulario en el sitio: tu nombre, correo, teléfono, nombre del negocio, idioma y forma de contacto preferidos, y los detalles que escribes sobre tu proyecto.",
+            "Cuando nos escribes por correo o mensaje: lo que tú decidas enviar.",
+            "Datos básicos del sitio: páginas visitadas, tipo de dispositivo y navegador, y ubicación aproximada. Si la analítica está activada, Google Analytics recopila estos datos con cookies."
+          ]
+        },
+        {
+          "h": "Lo que nunca pedimos en el sitio",
+          "p": [
+            "Los formularios del sitio no aceptan números de Seguro Social, ITIN, pasaporte ni copias de documentos de identidad. Si se escribe algo así, el formulario te pide quitarlo."
+          ]
+        },
+        {
+          "h": "Documentos para servicios de apertura de negocio",
+          "p": [
+            "Para LLC, EIN, ITIN y otros servicios de apertura de negocio, los documentos necesarios se envían directamente por correo a {email}, nunca por el sitio web.",
+            "Después de hablar, te enviamos por correo la lista exacta de lo que necesitamos. Envía solo esos documentos. Para más protección, puedes mandar los PDF con contraseña y compartir la contraseña por separado por mensaje o WhatsApp.",
+            "Usamos tus documentos solo para preparar la solicitud que nos pediste. No los vendemos, no los compartimos para marketing y no los usamos para nada más.",
+            "Los guardamos solo el tiempo necesario para terminar el servicio y después los borramos, normalmente dentro de los 30 días posteriores, a menos que nos pidas guardar una copia o la ley exija otra cosa.",
+            "El correo normal no está totalmente cifrado. Si prefieres entregar los documentos de otra forma, avísanos y buscamos una opción que funcione para ti."
+          ]
+        },
+        {
+          "h": "Cómo usamos tu información",
+          "p": [
+            "Para responderte, preparar cotizaciones, prestar los servicios que contratas, enviar facturas y mejorar el sitio. Solo enviamos correos de marketing si tú lo pides."
+          ]
+        },
+        {
+          "h": "Con quién la compartimos",
+          "p": [
+            "Nunca vendemos tu información. Solo la compartimos con los servicios que nos ayudan a operar, como el alojamiento del sitio y de los formularios (Netlify), el correo (Google) y WhatsApp cuando nos contactas por ahí.",
+            "Cuando nos contratas para ayudarte con una solicitud, la información de esa solicitud va a la agencia donde se presenta, como la Florida Division of Corporations o el IRS.",
+            "Solo compartimos tu información con un abogado, contador u otro profesional si tú lo pides, o si la ley lo exige."
+          ]
+        },
+        {
+          "h": "Cuánto tiempo la guardamos",
+          "p": [
+            "Solicitudes de cotización y mensajes: hasta 2 años, para dar seguimiento a tu proyecto. Facturas y registros de pago: el tiempo que exijan las reglas fiscales. Documentos de apertura de negocio: ver la sección de arriba."
+          ]
+        },
+        {
+          "h": "Tus opciones",
+          "p": [
+            "Puedes pedirnos en cualquier momento ver, corregir o borrar la información que tenemos sobre ti. Escribe a {email} y te respondemos en un máximo de 30 días."
+          ]
+        },
+        {
+          "h": "Menores de edad",
+          "p": [
+            "Este sitio y nuestros servicios son para adultos. No recopilamos a sabiendas información de menores de 18 años."
+          ]
+        },
+        {
+          "h": "Cambios",
+          "p": [
+            "Si cambiamos esta política, actualizamos la fecha al inicio de esta página."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "intro": "Estos términos aplican cuando usas este sitio o contratas a Avora Business & Creative Studio (“Avora”, “nosotros”). Cada proyecto también recibe una propuesta o factura por escrito; si dice algo diferente, aplica la propuesta o factura.",
+      "sections": [
+        {
+          "h": "Cotizaciones y alcance",
+          "p": [
+            "Los precios del sitio están en dólares estadounidenses. “Desde” es el precio para el alcance descrito en ese servicio. Si tu proyecto necesita más, te enviamos una cotización por escrito antes de cualquier trabajo o pago."
+          ]
+        },
+        {
+          "h": "Pagos",
+          "p": [
+            "Los proyectos de sitio web empiezan con un depósito del 50%, y el resto se factura antes de que el sitio salga al aire. Los demás servicios únicos se pagan antes de empezar. Los planes mensuales se cobran cada mes en la misma fecha."
+          ]
+        },
+        {
+          "h": "Planes mensuales",
+          "p": [
+            "Los planes mensuales son mes a mes. Puedes cancelar en cualquier momento con 30 días de aviso por correo. Cada plan dice exactamente lo que incluye cada mes; las publicaciones u horas no usadas no se acumulan."
+          ]
+        },
+        {
+          "h": "Cancelaciones y reembolsos",
+          "p": [
+            "Si cancelas antes de que empiece el trabajo, te devolvemos el pago completo. Una vez que el trabajo empezó, los pagos cubren lo que ya se hizo y no son reembolsables. Las tarifas pagadas a terceros (como tarifas del estado, dominios o presupuesto de anuncios) no las podemos reembolsar nosotros."
+          ]
+        },
+        {
+          "h": "Cambios y revisiones",
+          "p": [
+            "Cada servicio indica cuántas rondas de cambios incluye. Los cambios extra o fuera del alcance acordado se cotizan antes."
+          ]
+        },
+        {
+          "h": "Lo que necesitamos de ti",
+          "p": [
+            "Información correcta, el contenido y los materiales del proyecto (textos, fotos, archivos del logo) y respuestas en un tiempo razonable. Los retrasos de tu parte pueden mover los plazos."
+          ]
+        },
+        {
+          "h": "Costos de terceros",
+          "p": [
+            "Dominio, hosting, suscripciones de correo, tarifas del estado, tarifas del gobierno, mejoras de impresión y presupuesto de anuncios no están incluidos en nuestros precios, salvo que el servicio lo indique. Tú les pagas directamente a esos proveedores."
+          ]
+        },
+        {
+          "h": "Tarjetas de presentación",
+          "p": [
+            "Las tarjetas impresas normalmente están listas en unos 15 días. Las enviamos a tu dirección o puedes recogerlas en Jacksonville, Florida. Revisa bien la prueba final; imprimimos exactamente lo que apruebes."
+          ]
+        },
+        {
+          "h": "Propiedad",
+          "p": [
+            "Una vez pagado el proyecto por completo, el sitio web, el logo y los archivos de diseño finales que hicimos son tuyos. Las tipografías, fotos de banco de imágenes, plugins y otras herramientas con licencia siguen sus propias licencias. Podemos mostrar tu proyecto en nuestro portafolio, a menos que nos pidas no hacerlo."
+          ]
+        },
+        {
+          "h": "Sin garantías",
+          "p": [
+            "Hacemos un trabajo cuidadoso y honesto, pero no garantizamos la aprobación de solicitudes de LLC, EIN o ITIN, la verificación del Perfil de Empresa en Google, posiciones en buscadores, resultados de anuncios ni ventas."
+          ]
+        },
+        {
+          "h": "Servicios de apertura de negocio",
+          "p": [
+            "Avora ofrece únicamente asistencia administrativa y con solicitudes, no asesoría legal ni fiscal. Lee nuestro Aviso Legal."
+          ]
+        },
+        {
+          "h": "Límite de responsabilidad",
+          "p": [
+            "En la medida que la ley lo permita, nuestra responsabilidad total por cualquier reclamo relacionado con un servicio se limita a lo que nos pagaste por ese servicio."
+          ]
+        },
+        {
+          "h": "Ley aplicable",
+          "p": [
+            "Estos términos se rigen por las leyes del Estado de Florida. Cualquier disputa se tratará en el Condado de Duval, Florida."
+          ]
+        }
+      ]
+    },
+    "disclaimer": {
+      "intro": "Léelo antes de usar nuestros servicios de apertura de negocio (LLC, EIN, ITIN, correo profesional y asistencia para lanzar tu negocio).",
+      "sections": [
+        {
+          "h": "Solo asistencia administrativa",
+          "p": [
+            "Avora ofrece asistencia administrativa y con solicitudes. No somos un bufete de abogados, una firma de contabilidad, un preparador de impuestos, un agente del IRS ni un Certifying Acceptance Agent del IRS, y nada de lo que decimos es asesoría legal o fiscal. Usar nuestros servicios no crea una relación abogado-cliente ni contador-cliente."
+          ]
+        },
+        {
+          "h": "Puedes hacerlo tú mismo, gratis",
+          "p": [
+            "El EIN es gratis directamente en el IRS. También puedes abrir una LLC y solicitar el ITIN por tu cuenta. Nuestra tarifa es por la ayuda opcional con el papeleo."
+          ]
+        },
+        {
+          "h": "Sin garantía de aprobación",
+          "p": [
+            "Las decisiones las toman el estado o el IRS. Te ayudamos a preparar una solicitud completa, pero no garantizamos que la aprueben ni cuánto tardará."
+          ]
+        },
+        {
+          "h": "ITIN",
+          "p": [
+            "Quién puede obtener un ITIN y qué documentos se necesitan depende de la situación de cada persona. Compartimos las instrucciones generales del IRS; no decidimos la elegibilidad, no certificamos documentos y no preparamos declaraciones de impuestos."
+          ]
+        },
+        {
+          "h": "Tarifas aparte",
+          "p": [
+            "Las tarifas del gobierno, los impuestos y los cargos de terceros siempre son aparte de las tarifas de Avora y se pagan directamente a la agencia o al proveedor."
+          ]
+        },
+        {
+          "h": "Tus documentos",
+          "p": [
+            "Los documentos se envían directamente por correo a {email}, nunca por este sitio. Consulta nuestra Política de Privacidad para ver cómo los cuidamos y cuándo los borramos."
+          ]
+        },
+        {
+          "h": "Cuándo necesitas un profesional",
+          "p": [
+            "Para preguntas legales, fiscales o casos complejos, podemos referirte a un abogado o contador con licencia."
+          ]
+        },
+        {
+          "h": "Fuentes oficiales",
+          "p": [
+            "Siempre puedes ir directo a las fuentes oficiales:"
+          ],
+          "links": [
+            {
+              "label": "Florida Division of Corporations (Sunbiz)",
+              "href": "https://dos.fl.gov/sunbiz/"
+            },
+            {
+              "label": "IRS: cómo obtener un EIN",
+              "href": "https://www.irs.gov/es/businesses/small-businesses-self-employed/get-an-employer-identification-number"
+            },
+            {
+              "label": "IRS: información sobre el ITIN",
+              "href": "https://www.irs.gov/es/individuals/individual-taxpayer-identification-number"
+            }
+          ]
+        },
+        {
+          "h": "Resultados de marketing",
+          "p": [
+            "El Perfil de Empresa en Google es gratis; nuestra tarifa es por la ayuda con la configuración. Las posiciones en buscadores, la verificación, los resultados de anuncios y las ventas nunca están garantizados."
+          ]
+        },
+        {
+          "h": "Traducciones",
+          "p": [
+            "Este sitio está disponible en inglés, portugués y español. Si las versiones son diferentes, aplica la versión en inglés."
+          ]
+        }
+      ]
+    }
+  }
+}
