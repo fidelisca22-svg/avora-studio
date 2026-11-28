@@ -5,7 +5,7 @@ type Variant = "primary" | "secondary" | "ghost";
 type Size = "md" | "lg";
 
 const base =
-  "inline-flex items-center justify-center gap-2 rounded-full font-extrabold " +
+  "inline-flex items-center justify-center gap-2 rounded-full text-center font-extrabold " +
   "transition-[background-color,color,transform,box-shadow] duration-200 ease-[var(--ease-out-soft)] " +
   "active:translate-y-px disabled:opacity-50 disabled:pointer-events-none min-h-11";
 

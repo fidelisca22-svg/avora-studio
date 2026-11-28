@@ -1,7 +1,21 @@
 {
   "meta": {
     "title": "Avora Business & Creative Studio",
-    "description": "Websites, digital marketing and business setup assistance for small businesses. Based in Jacksonville, Florida. English, Portuguese and Spanish."
+    "description": "Websites, digital marketing and business setup assistance for small businesses. Based in Jacksonville, Florida. English, Portuguese and Spanish.",
+    "descriptions": {
+      "/": "Avora is a personal business and creative studio in Jacksonville, Florida: business setup help, branding, websites and marketing, in English, Portuguese and Spanish.",
+      "/services": "Every Avora service in one place: business setup help, logos and brand identity, websites, Google Business Profile, social media and ads.",
+      "/services/website-design": "Custom websites for small businesses, built to bring in calls and quote requests, from a simple first site to a site in up to 3 languages.",
+      "/services/digital-marketing": "Google Business Profile, local SEO, social media and Google or Meta ads for small businesses, as one-time setups or monthly plans with clear limits.",
+      "/services/business-formation": "Help with the paperwork to start a business in the U.S.: LLC, EIN and ITIN application assistance, business email and a launch checklist. Not legal or tax advice.",
+      "/work": "Websites and brands Avora has created for cleaning companies, a container trading company and a CNC machine shop.",
+      "/pricing": "Clear prices for every Avora service: business setup, branding, websites, marketing and complete launch packages.",
+      "/about": "The story behind Avora and its founder, Camila Fidelis de Arruda, and why a part of you should always live inside your business.",
+      "/contact": "Tell us about your idea and request a quote. We reply within 1 business day, in English, Portuguese or Spanish.",
+      "/privacy": "How Avora collects, uses and protects your information, including documents for business setup services.",
+      "/terms": "The terms for using this website and hiring Avora Business & Creative Studio.",
+      "/disclaimer": "Avora provides administrative and application assistance only. It is not a law firm, tax preparer or IRS agent."
+    }
   },
   "nav": {
     "skip": "Skip to content",
@@ -111,7 +125,7 @@
       "email": "Email",
       "phone": "Phone",
       "business": "Business name",
-      "message": "Tell us about your project",
+      "message": "Tell us more about your project",
       "messageHint": "What do you need, and when?",
       "language": "Preferred language",
       "services": "What can we help with?",
@@ -120,7 +134,9 @@
       "submit": "Send request",
       "errorEmail": "Enter an email like name@example.com.",
       "errorRequired": "This field is required.",
-      "noSensitive": "Please don't include Social Security, passport or tax ID numbers here."
+      "noSensitive": "Please don't include Social Security, passport or tax ID numbers here.",
+      "messagePlaceholder": "Share any ideas, goals or details you already have in mind…",
+      "messageHelp": "Not sure where to start? That’s okay. We can figure it out together."
     },
     "process": {
       "step": "Step",
@@ -212,7 +228,7 @@
         "beginnings."
       ],
       "lead": "From your first business filing to your first website and beyond, Avora brings together creative thinking and practical business support to help turn your vision into something real.",
-      "primary": "Request a Quote",
+      "primary": "Let’s talk about your project",
       "secondary": "Explore Our Work",
       "compositionLabel": "Website projects by Avora"
     },
@@ -434,8 +450,8 @@
       "cta": "See all packages"
     },
     "cta": {
-      "primary": "Request a Quote",
-      "secondary": "See Packages",
+      "primary": "Let’s build something together",
+      "secondary": "Explore our services",
       "body": "Tell us what you’re imagining. We’ll help you take the first step."
     }
   },
@@ -515,15 +531,15 @@
     "blurb": "Websites · Marketing · Business setup",
     "business": "Business",
     "creative": "Creative",
-    "exploreBusiness": "Business services",
-    "exploreCreative": "Creative services",
+    "exploreBusiness": "Explore business services",
+    "exploreCreative": "Explore our services",
     "servicesBlurb": "Two studios, one partner",
     "workTitle": "Our work",
     "allWork": "All work",
     "storyLabel": "Our story",
     "readStory": "Read our story",
     "ctaBody": "Tell us what you’re imagining. We’ll help you take the first step.",
-    "heroLead": "When you believe in what you’re building, the details matter. Tell us what you want people to understand about your business and how you want them to feel when they discover it. We’ll bring your vision to life in the words you use, the website people land on, and the way you reach the people you want to work with.",
+    "heroLead": "From starting your business to creating its identity and growing its presence online, we help turn what you envision into something real, meaningful and unmistakably yours.",
     "ctaTitle": "Let’s talk.",
     "heroWords": [
       "Websites",
@@ -532,22 +548,30 @@
       "LLC · EIN · ITIN"
     ],
     "visit": "Visit site",
-    "seeHow": "See how it was made"
+    "seeHow": "See how it was made",
+    "heroEyebrow": "Business development · Branding · Websites · Marketing",
+    "launch": {
+      "title": "Everything you need to begin.",
+      "body": "Starting a business involves more than choosing a name. From business registration and brand identity to your website and digital presence, we bring the essential pieces together so you can focus on what you’re building.",
+      "cta": "Explore launch packages",
+      "includes": "Includes",
+      "note": "State filing fees are paid separately to the state."
+    }
   },
   "founderNote": {
     "label": "Behind Avora",
-    "title": "A thought behind Avora",
+    "title": "The heart behind Avora",
     "paras": [
       "I’ve always enjoyed getting to know people beyond what they do. Understanding where their ideas come from, what matters to them, and what they’ve imagined for themselves, even when they weren’t quite sure how to make it happen.",
       "To me, creating something is a mix of experiences, memories, places and moments. For some people the idea was always clear. For others, it took years to take shape. Both are beautiful.",
-      "The world is moving fast, and there’s so much information everywhere. That’s exactly why I believe a little piece of you should always live inside your business, so that no matter how much it grows, there’s always a part of you in what you created.",
-      "I love colors. I love shapes. I love to feel things and look at them from a different angle. So however you see your idea, I’m here to help give life to the colors and the vision that, for now, only exist in your mind.",
+      "The world is moving fast, and there’s so much information everywhere. That’s exactly why I believe a little piece of you should always live inside your business, so that no matter how much it grows, it still carries who you are.",
+      "I love colors and shapes, and I like to feel things and look at them from a different angle. So however you see your idea, I’m here to help give life to the colors and the vision that, for now, only exist in your mind.",
       "What I love most is seeing the excitement of my clients when something they once imagined becomes something they can finally share with the world."
     ],
     "sign": "— Camila",
-    "quoteLabel": "A thought behind Avora",
+    "quoteLabel": "The heart behind Avora",
     "quote": "Having personal taste is what makes us human.",
-    "attribution": "The founder · Avora Business & Creative Studio",
+    "attribution": "Camila Fidelis de Arruda — Founder of Avora",
     "closing": "Your vision is where we begin."
   },
   "certs": {
@@ -736,15 +760,15 @@
     "case": {
       "back": "All work",
       "industry": "Industry",
-      "services": "What I did",
+      "services": "What we delivered",
       "platform": "Platform",
       "visit": "Visit the site",
       "more": "More work",
-      "howMade": "How it was made",
+      "howMade": "Our approach, step by step",
       "seeHow": "See how it was made",
-      "brandTitle": "The brand",
-      "brief": "What the client wanted",
-      "style": "The style",
+      "brandTitle": "The project",
+      "brief": "The business & its needs",
+      "style": "Our creative approach",
       "palette": "Color palette",
       "typography": "Typography",
       "paletteSoon": "Palette and fonts coming soon."

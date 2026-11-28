@@ -33,7 +33,8 @@ export function ContactForm({ defaultPackages = [] as string[], locale }: { defa
     const form = e.currentTarget;
     const data = new FormData(form);
     const next: Record<string, string> = {};
-    for (const k of ["name", "email", "message", "budget", "method"]) if (!String(data.get(k) ?? "").trim()) next[k] = f("errorRequired");
+    // "message" is optional on purpose: people can reach out before they know exactly what they need.
+    for (const k of ["name", "email", "budget", "method"]) if (!String(data.get(k) ?? "").trim()) next[k] = f("errorRequired");
     const email = String(data.get("email") ?? "");
     if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) next.email = f("errorEmail");
     if (SENSITIVE_NUMBER.test(String(data.get("message") ?? ""))) next.message = t("sensitiveError");
@@ -61,7 +62,7 @@ export function ContactForm({ defaultPackages = [] as string[], locale }: { defa
       <TextInput label={f("business")} name="business" autoComplete="organization" optionalLabel={f("optional")} />
       <div className="md:col-span-2"><ServicePicker defaultSelected={defaultPackages} /></div>
       <div className="md:col-span-2">
-        <TextArea label={f("message")} name="message" required hint={`${f("messageHint")} ${f("noSensitive")}`} error={errors.message} />
+        <TextArea label={f("message")} name="message" optionalLabel={f("optional")} placeholder={f("messagePlaceholder")} hint={`${f("messageHelp")} ${f("noSensitive")}`} error={errors.message} />
       </div>
       <Select label={t("budget")} name="budget" required error={errors.budget} defaultValue=""
         options={[{ value: "", label: t("choose") }, ...budget.map((b) => ({ value: b, label: b }))]} />

@@ -1,7 +1,21 @@
 {
   "meta": {
     "title": "Avora Business & Creative Studio",
-    "description": "Sites, marketing digital e assistência para abertura de empresas nos EUA. Sediada em Jacksonville, Flórida. Atendimento em português, inglês e espanhol."
+    "description": "Sites, marketing digital e assistência para abertura de empresas nos EUA. Sediada em Jacksonville, Flórida. Atendimento em português, inglês e espanhol.",
+    "descriptions": {
+      "/": "A Avora é um estúdio criativo e de negócios em Jacksonville, Flórida: ajuda para abrir sua empresa, marca, sites e marketing, em português, inglês e espanhol.",
+      "/services": "Todos os serviços da Avora em um só lugar: abertura de empresa, logo e identidade visual, sites, Perfil da Empresa no Google, redes sociais e anúncios.",
+      "/services/website-design": "Sites sob medida para pequenas empresas, feitos para gerar ligações e pedidos de orçamento, do primeiro site simples a um site em até 3 idiomas.",
+      "/services/digital-marketing": "Perfil da Empresa no Google, SEO local, redes sociais e anúncios no Google ou na Meta para pequenas empresas, em serviços avulsos ou planos mensais com limites claros.",
+      "/services/business-formation": "Ajuda com a papelada para abrir uma empresa nos EUA: assistência com LLC, EIN e ITIN, e-mail profissional e checklist de lançamento. Não é consultoria jurídica ou tributária.",
+      "/work": "Sites e marcas que a Avora criou para empresas de limpeza, uma empresa de comércio de contêineres e uma usinagem CNC.",
+      "/pricing": "Preços claros para todos os serviços da Avora: abertura de empresa, marca, sites, marketing e pacotes completos.",
+      "/about": "A história por trás da Avora e da sua fundadora, Camila Fidelis de Arruda, e por que uma parte de você deve sempre viver dentro do seu negócio.",
+      "/contact": "Conte a sua ideia e peça um orçamento. Respondemos em até 1 dia útil, em português, inglês ou espanhol.",
+      "/privacy": "Como a Avora coleta, usa e protege suas informações, incluindo documentos dos serviços de abertura de empresa.",
+      "/terms": "Os termos para usar este site e contratar a Avora Business & Creative Studio.",
+      "/disclaimer": "A Avora oferece apenas assistência administrativa e no preenchimento de pedidos. Não é escritório de advocacia, preparador de impostos nem agente do IRS."
+    }
   },
   "nav": {
     "skip": "Pular para o conteúdo",
@@ -51,7 +65,7 @@
     "work": "Nosso Trabalho",
     "caseStudy": "Estudo de caso",
     "pricing": "Preços e Pacotes",
-    "contact": "Pedir Orçamento",
+    "contact": "Pedir orçamento",
     "privacy": "Política de Privacidade",
     "terms": "Termos de Serviço",
     "disclaimer": "Aviso Legal",
@@ -111,7 +125,7 @@
       "email": "E-mail",
       "phone": "Telefone",
       "business": "Nome da empresa",
-      "message": "Conte sobre o seu projeto",
+      "message": "Conte mais sobre o seu projeto",
       "messageHint": "Do que você precisa e para quando?",
       "language": "Idioma preferido",
       "services": "Como podemos ajudar?",
@@ -120,7 +134,9 @@
       "submit": "Enviar pedido",
       "errorEmail": "Digite um e-mail como nome@exemplo.com.",
       "errorRequired": "Este campo é obrigatório.",
-      "noSensitive": "Não inclua aqui números de Social Security, passaporte ou identificação fiscal."
+      "noSensitive": "Não inclua aqui números de Social Security, passaporte ou identificação fiscal.",
+      "messagePlaceholder": "Compartilhe ideias, objetivos ou detalhes que você já tenha em mente…",
+      "messageHelp": "Não sabe por onde começar? Tudo bem. A gente descobre junto."
     },
     "process": {
       "step": "Etapa",
@@ -212,7 +228,7 @@
         "ousados."
       ],
       "lead": "Do primeiro registro da sua empresa ao seu primeiro site e além, a Avora une pensamento criativo e apoio prático ao seu negócio para transformar a sua visão em algo real.",
-      "primary": "Pedir Orçamento",
+      "primary": "Vamos conversar sobre o seu projeto",
       "secondary": "Ver Nosso Trabalho",
       "compositionLabel": "Projetos de sites da Avora"
     },
@@ -434,8 +450,8 @@
       "cta": "Ver todos os pacotes"
     },
     "cta": {
-      "primary": "Pedir Orçamento",
-      "secondary": "Ver Pacotes",
+      "primary": "Vamos criar algo juntos",
+      "secondary": "Conheça nossos serviços",
       "body": "Conte o que você está imaginando. A gente ajuda você a dar o primeiro passo."
     }
   },
@@ -515,15 +531,15 @@
     "blurb": "Sites · Marketing · Abertura de empresa",
     "business": "Negócios",
     "creative": "Criativo",
-    "exploreBusiness": "Serviços de negócios",
-    "exploreCreative": "Serviços criativos",
+    "exploreBusiness": "Conheça os serviços de negócios",
+    "exploreCreative": "Conheça nossos serviços",
     "servicesBlurb": "Dois estúdios, um só parceiro",
     "workTitle": "Nosso trabalho",
     "allWork": "Todo o trabalho",
     "storyLabel": "Nossa história",
     "readStory": "Ler nossa história",
     "ctaBody": "Conte o que você está imaginando. A gente ajuda você a dar o primeiro passo.",
-    "heroLead": "Quando você acredita no que está construindo, os detalhes importam. Conte pra gente o que você quer que as pessoas entendam sobre o seu negócio e como quer que se sintam ao conhecê-lo. A gente traduz a sua visão nas palavras que você usa, no site que apresenta o seu trabalho e na forma como você chega às pessoas com quem quer trabalhar.",
+    "heroLead": "Da abertura da sua empresa à criação da identidade dela e ao crescimento da sua presença online, ajudamos a transformar o que você imagina em algo real, significativo e inconfundivelmente seu.",
     "ctaTitle": "Vamos conversar.",
     "heroWords": [
       "Sites",
@@ -532,22 +548,30 @@
       "LLC · EIN · ITIN"
     ],
     "visit": "Visitar site",
-    "seeHow": "Ver como foi feito"
+    "seeHow": "Ver como foi feito",
+    "heroEyebrow": "Desenvolvimento de negócios · Marca · Sites · Marketing",
+    "launch": {
+      "title": "Tudo o que você precisa para começar.",
+      "body": "Abrir um negócio vai além de escolher um nome. Do registro da empresa e da identidade da marca ao site e à presença digital, reunimos as peças essenciais para que você possa se concentrar no que está construindo.",
+      "cta": "Conheça os pacotes completos",
+      "includes": "Inclui",
+      "note": "As taxas de registro do estado são pagas separadamente ao estado."
+    }
   },
   "founderNote": {
     "label": "Por trás da Avora",
-    "title": "Um pensamento por trás da Avora",
+    "title": "O coração por trás da Avora",
     "paras": [
       "Sempre gostei de conhecer as pessoas além do que elas fazem. Entender de onde vêm suas ideias, o que importa para elas e o que imaginaram para si mesmas, mesmo quando não sabiam bem como fazer isso acontecer.",
       "Para mim, criar algo é uma mistura de experiências, memórias, lugares e momentos. Para algumas pessoas, a ideia sempre foi clara. Para outras, ela levou anos para ganhar forma. As duas coisas são bonitas.",
-      "O mundo está se movendo rápido e tem informação demais por todo lado. É justamente por isso que acredito que um pedacinho de você deve sempre viver dentro do seu negócio, para que, não importa o quanto ele cresça, sempre exista uma parte sua naquilo que você criou.",
-      "Eu amo cores. Amo formas. Gosto de sentir as coisas e olhar para elas de outro ângulo. Então, seja qual for o jeito que você enxerga a sua ideia, estou aqui para ajudar a dar vida às cores e à visão que, por enquanto, só existem na sua cabeça.",
+      "O mundo está se movendo rápido e tem informação demais por todo lado. É justamente por isso que acredito que um pedacinho de você deve sempre viver dentro do seu negócio, para que, não importa o quanto ele cresça, ele continue carregando quem você é.",
+      "Eu amo cores e formas, e gosto de sentir as coisas e olhar para elas de outro ângulo. Então, seja qual for o jeito que você enxerga a sua ideia, estou aqui para ajudar a dar vida às cores e à visão que, por enquanto, só existem na sua cabeça.",
       "O que eu mais amo é ver a empolgação dos meus clientes quando algo que eles um dia imaginaram se torna algo que finalmente podem compartilhar com o mundo."
     ],
     "sign": "— Camila",
-    "quoteLabel": "Um pensamento por trás da Avora",
+    "quoteLabel": "O coração por trás da Avora",
     "quote": "Ter gosto pessoal é o que nos torna humanos.",
-    "attribution": "A fundadora · Avora Business & Creative Studio",
+    "attribution": "Camila Fidelis de Arruda — Fundadora da Avora",
     "closing": "Tudo começa com a sua visão."
   },
   "certs": {
@@ -736,15 +760,15 @@
     "case": {
       "back": "Todo o trabalho",
       "industry": "Setor",
-      "services": "O que eu fiz",
+      "services": "O que entregamos",
       "platform": "Plataforma",
       "visit": "Visitar o site",
       "more": "Mais trabalhos",
-      "howMade": "Como foi feito",
+      "howMade": "Nossa abordagem, passo a passo",
       "seeHow": "Ver como foi feito",
-      "brandTitle": "A marca",
-      "brief": "O que o projeto precisava",
-      "style": "O estilo",
+      "brandTitle": "O projeto",
+      "brief": "O negócio e o que ele precisava",
+      "style": "Nossa abordagem criativa",
       "palette": "Paleta de cores",
       "typography": "Tipografia",
       "paletteSoon": "Paleta e fontes em breve."
