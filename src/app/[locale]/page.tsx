@@ -52,11 +52,12 @@ export default async function Home({ params }: Props) {
           <SectionNumber n={1} size="xl" />
         </Half>
         <Half className="justify-center bg-butter">
-          <div className="relative mx-auto w-full max-w-lg px-[15%] py-4 md:py-8">
+          <div className="relative mx-auto w-full max-w-lg px-[15%] py-4 md:py-8 [container-type:inline-size]">
             <ParenShape side="left" className="absolute left-0 top-0 h-full w-[13%]" />
             <ParenShape side="right" className="absolute right-0 top-0 h-full w-[13%]" />
-            <ul className="space-y-1 font-display text-[clamp(1.75rem,0.9rem+2.6vw,3.5rem)] font-extrabold uppercase leading-[0.95] tracking-[-0.045em]">
-              {(t.raw("newHome.heroWords") as string[]).map((w) => <li key={w}>{w}</li>)}
+            <ul className="space-y-1 font-display [font-size:min(clamp(1.75rem,0.9rem+2.6vw,3.5rem),13cqi)] font-extrabold uppercase leading-[0.95] tracking-[-0.045em]">
+              {/* Each line stays on one line ("LLC · EIN · ITIN" never breaks); the size shrinks to fit instead. */}
+              {(t.raw("newHome.heroWords") as string[]).map((w) => <li key={w} className="whitespace-nowrap">{w}</li>)}
             </ul>
           </div>
         </Half>

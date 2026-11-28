@@ -10,7 +10,7 @@ export const site = {
     pt: "Tudo começa com a sua visão.",
     es: "Todo comienza con tu visión.",
   },
-  url: "" as string, // e.g. "https://avorastudio.com"
+  url: "https://avoracreative.netlify.app" as string, // switch to the custom domain once it is connected
   email: "fidelisca22@gmail.com" as string,
   phone: "(904) 239-7994" as string, // display format, e.g. "(904) 000-0000"
   whatsapp: "19042397994" as string, // international digits only, e.g. "19040000000"
